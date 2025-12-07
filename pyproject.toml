@@ -1,0 +1,18 @@
+[project]
+name = "mrcl700"
+version = "0.1.0"
+description = "Control library for the Microqubic MRCL700 3D Imager Pro"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+terminal = "terminal:main"
+
+[tool.uv]
+package = true
+
+[tool.setuptools]
+py-modules = ["mrcl700", "terminal"]
